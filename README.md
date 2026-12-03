@@ -25,6 +25,7 @@ hace falta crear una cuenta para el ranking).
 | [docs/FUNCIONALIDADES.md](./docs/FUNCIONALIDADES.md) | Bucle de juego, mecánicas de luz, contenido (personajes, armas, reliquias, enemigos...), online |
 | [docs/TECNOLOGIAS.md](./docs/TECNOLOGIAS.md) | Lenguajes, stack (Three.js, WebAudio, Supabase, Vite) y herramientas de calidad |
 | [docs/ARQUITECTURA.md](./docs/ARQUITECTURA.md) | Estructura, motor, rendimiento, datos de balance y sistema anti-trampas |
+| [CONTRIBUTING.md](./CONTRIBUTING.md) | Ramas (`master`, `develop`, `feature/*`) y cómo publicar |
 
 ## En cifras (v1.10)
 
