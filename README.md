@@ -40,7 +40,7 @@ audio sintetizado con **WebAudio**; cuentas y ranking validado en servidor con *
 
 ## Autor
 
-**Adrián Martínez Medina** · [Portfolio](https://adrimartinezmedina.github.io/react-portfolio-cv/) ·
+**Adrián Martínez Medina** · [Portfolio](https://adrianmartinezmedina.dev) ·
 [GitHub](https://github.com/AdriMartinezMedina)
 
 © 2026 Adrián Martínez Medina. Todos los derechos reservados (ver [LICENSE](./LICENSE)).
