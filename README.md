@@ -6,7 +6,7 @@
 que sobrevivir **10 minutos de Noche Eterna** en el Pantano de Velasombra hasta que llegue el amanecer. Las armas
 disparan solas; tú te mueves, saltas, haces *dash*, eliges mejoras y, sobre todo, **juegas con la luz**.
 
-🎮 **Jugar gratis en el navegador:** [lumbre-lemon.vercel.app](https://lumbre-lemon.vercel.app) (versión de pruebas v1.10;
+🎮 **Jugar gratis en el navegador:** [lumbre.adrianmartinezmedina.dev](https://lumbre.adrianmartinezmedina.dev) (versión de pruebas v1.10;
 hace falta crear una cuenta para el ranking).
 
 > **Repositorio de escaparate.** El código fuente de LUMBRE es privado (el objetivo es publicarlo como juego de pago en
