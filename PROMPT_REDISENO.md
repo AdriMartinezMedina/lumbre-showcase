@@ -10,7 +10,7 @@ y no está cubierto aquí. Verifica cada paso: enlaces, imágenes y cómo se ve 
   imágenes (`assets/`). El código del juego es **privado** (repo `Bonk`, ruta local
   `C:\Users\amart\Documents\Proyectos\Bonk`) y no puede filtrarse aquí.
 - Su función: que un reclutador o un jugador entienda en 30 segundos qué es el juego, cómo está hecho y lo pruebe
-  (<https://lumbre-lemon.vercel.app>).
+  (<https://lumbre.adrianmartinezmedina.dev>).
 - Depende del rediseño del juego: haz este trabajo **después** de que la nueva interfaz de LUMBRE esté en producción
   (ver `Bonk/PROMPT_REDISENO.md`).
 
